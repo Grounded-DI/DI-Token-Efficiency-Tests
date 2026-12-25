@@ -1,0 +1,21 @@
+module,question,arm,direct_pass,hybrid_pass,direct_reasoning,hybrid_reasoning,reduction_pct,above92
+DI Weather,Humidity,native,True,True,135,737,-445.9259,False
+DI Weather,Vapor deficit,native,True,True,118,1240,-950.8475,False
+DI Weather,Wind chill,native,True,True,126,381,-202.381,False
+DI Weather,Storm totals,native,True,True,318,275,13.522,False
+CleanWaterWise,Uniform trend,native,True,True,101,92,8.9109,False
+CleanWaterWise,Irregular trend,native,True,True,155,126,18.7097,False
+MathWise,Matrix 5x5,native,True,True,140,516,-268.5714,False
+MathWise,Matrix 7x7,native,True,True,201,188,6.4677,False
+FastPath Family 2.0,Missing shipping,native,True,True,0,0,,False
+FastPath Family 2.0,Recurring budget,native,True,True,14,0,100.0,True
+DI Weather,Humidity,family,True,True,135,1701,-1160.0,False
+DI Weather,Vapor deficit,family,True,True,118,1957,-1558.4746,False
+DI Weather,Wind chill,family,True,True,126,1350,-971.4286,False
+DI Weather,Storm totals,family,True,True,318,329,-3.4591,False
+CleanWaterWise,Uniform trend,family,True,True,101,94,6.9307,False
+CleanWaterWise,Irregular trend,family,True,True,155,155,0.0,False
+MathWise,Matrix 5x5,family,True,True,140,502,-258.5714,False
+MathWise,Matrix 7x7,family,True,True,201,651,-223.8806,False
+FastPath Family 2.0,Missing shipping,family,True,True,0,0,,False
+FastPath Family 2.0,Recurring budget,family,True,True,14,22,-57.1429,False
