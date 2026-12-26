@@ -1,0 +1,5 @@
+f22580cd26d30f663d75ed6585a63f9a028770441279d0dff63ebd0ee8b8dd80  README.md
+86b91f592f4737420b0d9fad464cd2a352a5ba8d7b0ebb3a54d455811d8daa09  studies/2026-12-25-handoff-efficiency/README.md
+d8edafd7e52b1e87c9e4eb06c945ebd3ae0fb0e83cdac5164f3cb773a3bf1802  studies/2026-12-25-handoff-efficiency/family-handoff.md
+08ed253db6e2767567fec461acf9f61033298c1ee0a1e59ea84fc8c1dfcdf2fc  studies/2026-12-25-handoff-efficiency/fresh-three-offer.md
+871d9743a9816690dad7f638c162b2a7c39d70493a4895df15d6dc97881df881  studies/2026-12-25-handoff-efficiency/three-offer-handoff.md
